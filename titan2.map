@@ -1,0 +1,16 @@
+# map : def
+# RoboMind Map Definition
+# Generated with RoboMind Version 7.0
+# Copyright © 2005 - 2018
+# http://www.robomind.net
+
+extra:
+
+paint:
+
+map:
+AAAAA AAAAA  AAAAA  AAAAA  AAA A
+  A     A      A    A   A  A A A
+  A     A      A    AAAAA  A A A
+  A     A      A    A   A  A A A
+  A   AAAAA    A    A   A  A AAA
